@@ -1,6 +1,6 @@
 // ===== Shop settings =====
 // Put your WhatsApp number in international format, digits only (92 = Pakistan).
-const WHATSAPP_NUMBER = "923000000000";
+const WHATSAPP_NUMBER = "923145661676";
 
 // ===== Products =====
 // To use real photos: put images in an "images" folder and set image: "images/your-photo.jpg".
